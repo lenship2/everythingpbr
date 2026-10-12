@@ -4,6 +4,7 @@ patch
 	insert
 	{
 		$decal					"1"
+		$alphatransmittance		"0"
 	}
 	replace
 	{
