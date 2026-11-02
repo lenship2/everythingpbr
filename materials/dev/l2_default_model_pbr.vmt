@@ -9,7 +9,7 @@ PBR
 	$model					"1"
 
 	//set parallax to the highest quality.
-	$parallaxscale          "2"
+	// $parallaxscale          "2"
 
 	//there's not really a situation where you would want this off (for now). 
 	//the mrao maps have full alpha by default so enabling this doesnt change anything in most situations,
