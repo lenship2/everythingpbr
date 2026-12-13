@@ -8,7 +8,11 @@ patch
 		$mraotexture			"pbr\concrete\factory_concrete_01_MRAO"
 		
 		$hsv					"[0.99 1 1.1]"
-		
+
 		$surfaceprop			"concrete"
+	}
+	replace
+	{
+		%noportal				"0"	
 	}
 }
